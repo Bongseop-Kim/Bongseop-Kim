@@ -25,7 +25,7 @@ React · TypeScript · FastAPI · PostgreSQL · GCP · Cloudflare · OpenTofu
 | 저장소 | 고친 문제 | 반영 |
 | :--- | :--- | :--- |
 | [edwardkim/rhwp](https://github.com/edwardkim/rhwp) | HTML 붙여넣기의 표 테두리와 글자 서식 오류, 삭제한 사진이 HWPX 파일에 남는 문제, 빈 문단의 커서 위치 | [#9017](https://github.com/edwardkim/rhwp/pull/9017), [#9054](https://github.com/edwardkim/rhwp/pull/9054) |
-| [stablyai/orca](https://github.com/stablyai/orca) | Orca에서 설치한 Codex 플러그인이 재시작 뒤 사라지는 문제 | [#20150](https://github.com/stablyai/orca/pull/20150) 공동 작성 |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca에서 설치한 Codex 플러그인이 재시작 뒤 사라지는 문제 | [#20150](https://github.com/stablyai/orca/pull/20150)<br>공동 작성 |
 | [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | cmux 터미널에서 질문 창이 뜨자마자 닫히는 문제 | [#2709](https://github.com/Yeachan-Heo/oh-my-codex/pull/2709) |
 
 ### 기술
