@@ -1,70 +1,35 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=818CF8&center=true&vCenter=true&width=700&lines=React+Native+%2F+Expo+Developer;AI-driven+development+with+Claude+Code;Plan+%E2%86%92+Implement+%E2%86%92+Verify+%E2%86%92+Deliver;Every+PR+reviewed+by+CodeRabbit" alt="Typing SVG" />
-</div>
+[![김봉섭, 모바일·프론트엔드 개발자](./banner.png)](https://kim-bong-seop.pages.dev/about/)
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Bongseop-Kim&color=818CF8&style=flat" alt="Profile Views" />
-</div>
+되고시스템에서 산업안전 SaaS의 React Native 앱을 전담하고 웹 서비스도 함께 개발합니다. 회사 밖에서는 맞춤 넥타이 쇼핑몰 ESSE SION을 만들어 결제부터 인프라까지 직접 운영합니다.
 
-<br/>
+[블로그](https://kim-bong-seop.pages.dev) · [경력 소개](https://kim-bong-seop.pages.dev/about/) · [이메일](mailto:bong989971@gmail.com)
 
----
-## E-mail : biblecokie@naver.com
+### 대표 프로젝트: [ESSE SION](https://essesion.com)
 
-## 이렇게 개발합니다
+아버지의 넥타이 공장에서 만드는 넥타이를 파는 쇼핑몰입니다. 2026년 6월부터 실제 결제를 받고 있습니다.
 
-AI 도구를 단순 활용하는 차원을 넘어, **개발 환경의 생산성을 극대화하는 인프라와 워크플로우를 직접 설계**합니다.
+- 고객이 템플릿에서 색과 로고를 바꾸면 브라우저가 넥타이 모양에 바로 합성합니다.
+- 흩어진 결제와 권한 규칙을 FastAPI로 모으고 [Supabase에서 GCP로 옮겼습니다](https://kim-bong-seop.pages.dev/posts/supabase-to-gcp-migration/).
+- 두 주소를 함께 운영하며 결제와 로그인을 확인한 뒤 [도메인을 이전했습니다](https://kim-bong-seop.pages.dev/posts/domain-move-dual-run-cutover/).
 
-| 분야 | 내용 | 성과 |
+React · TypeScript · FastAPI · PostgreSQL · GCP · Cloudflare · OpenTofu
+
+### 회사에서 해결한 문제
+
+- **[iPhone Safari에서만 사진 업로드가 실패했습니다.](https://kim-bong-seop.pages.dev/posts/ios-safari-http2-first-post-reset/)** 패킷을 캡처해 새 HTTP/2 연결의 첫 요청에서 끊기는 조건을 찾고 우회했습니다.
+- **[모바일에서 문서를 고치면 표와 사진 서식이 사라졌습니다.](https://kim-bong-seop.pages.dev/posts/rhwp-native-expo-module-upstream/)** 오픈소스 Rust 문서 엔진을 Swift와 Kotlin 모듈로 앱에 내장했습니다.
+- **[모바일 앱 로그인이 간헐적으로 풀렸습니다.](https://kim-bong-seop.pages.dev/posts/mobile-auth-session-refresh/)** 서버 방식과 맞지 않아 실패하던 토큰 갱신을 고치고, 동시 갱신을 한 번으로 합쳤습니다.
+
+### 오픈소스 기여
+
+| 저장소 | 고친 문제 | 반영 |
 | :--- | :--- | :--- |
-| **AI CI/CD & 품질 자동화** | Git Pre-commit 및 GitHub Actions를 연계하여, AI 생성 코드의 정합성과 운영 효율성을 관리하는 피드백 루프 운영 | 배포 안정성 및 코드 품질 극대화 |
-| **멀티 LLM 오케스트레이션** | Claude·Codex·Gemini 중 최적의 모델로 작업을 자동 위임하는 [oh-my-bridge](https://github.com/Bongseop-Kim/oh-my-bridge) MCP 서버 개발 | 비용 **약 50% 절감**, 작업 품질 향상 |
-| **사내 디자인 시스템 구축** | DDS(Duego Design System) 도입을 제안하고, Claude Code 플러그인으로 패키징하여 UI 일관성 유지 | UI 개발 시간 **약 60% 단축** |
-| **BFF-less 아키텍처** | Supabase의 RLS, RPC, Trigger를 활용해 서버리스 기반의 보안과 데이터 무결성을 보장하는 효율적 아키텍처 지향 | 시스템 복잡도 감소 및 생산성 개선 |
+| [edwardkim/rhwp](https://github.com/edwardkim/rhwp) | HTML 붙여넣기의 표 테두리와 글자 서식 오류, 삭제한 사진이 HWPX 파일에 남는 문제, 빈 문단의 커서 위치 | [#9017](https://github.com/edwardkim/rhwp/pull/9017), [#9054](https://github.com/edwardkim/rhwp/pull/9054) |
+| [stablyai/orca](https://github.com/stablyai/orca) | Orca에서 설치한 Codex 플러그인이 재시작 뒤 사라지는 문제 | [#20150](https://github.com/stablyai/orca/pull/20150) 공동 작성 |
+| [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | cmux 터미널에서 질문 창이 뜨자마자 닫히는 문제 | [#2709](https://github.com/Yeachan-Heo/oh-my-codex/pull/2709) |
 
-<br/>
+### 기술
 
----
+React Native · Expo · TypeScript · Next.js · Swift · Kotlin · FastAPI · PostgreSQL · GCP
 
-## Tech Stack
-
-<div align="center">
-
-**Languages & Frameworks**
-<br>
-<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" /> <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" />
-
-<br>
-
-**Backend & Infra**
-<br>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-
-<br>
-
-**AI & Tooling**
-<br>
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini_CLI-8E75C2?style=for-the-badge&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" /> <img src="https://img.shields.io/badge/Turborepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white" /> <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" /> <img src="https://img.shields.io/badge/Playwright-45BA4B?style=for-the-badge&logo=playwright&logoColor=white" />
-
-</div>
-
-<br/>
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bongseop-Kim&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bongseop-Kim&layout=compact&langs_count=7&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Bongseop-Kim&theme=tokyonight&hide_border=true&locale=ko" alt="GitHub Streak" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bongseop-Kim&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
-</div>
+회사 코드와 ESSE SION 저장소는 비공개입니다. 구현 과정은 블로그에 정리했습니다.
