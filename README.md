@@ -12,7 +12,7 @@
 - 흩어진 결제와 권한 규칙을 FastAPI로 모으고 [Supabase에서 GCP로 옮겼습니다](https://kim-bong-seop.pages.dev/posts/supabase-to-gcp-migration/).
 - 두 주소를 함께 운영하며 결제와 로그인을 확인한 뒤 [도메인을 이전했습니다](https://kim-bong-seop.pages.dev/posts/domain-move-dual-run-cutover/).
 
-React · TypeScript · FastAPI · PostgreSQL · GCP · Cloudflare · OpenTofu
+<img src="./tech/react.svg" width="28" height="28" align="center" alt="">&nbsp;React &nbsp; <img src="./tech/typescript.svg" width="28" height="28" align="center" alt="">&nbsp;TypeScript &nbsp; <img src="./tech/fastapi.svg" width="28" height="28" align="center" alt="">&nbsp;FastAPI &nbsp; <img src="./tech/postgresql.svg" width="28" height="28" align="center" alt="">&nbsp;PostgreSQL &nbsp; <img src="./tech/gcp.svg" width="28" height="28" align="center" alt="">&nbsp;GCP &nbsp; <img src="./tech/cloudflare.svg" width="28" height="28" align="center" alt="">&nbsp;Cloudflare &nbsp; <img src="./tech/opentofu.svg" width="28" height="28" align="center" alt="">&nbsp;OpenTofu
 
 ### 회사에서 해결한 문제
 
@@ -30,6 +30,6 @@ React · TypeScript · FastAPI · PostgreSQL · GCP · Cloudflare · OpenTofu
 
 ### 기술
 
-React Native · Expo · TypeScript · Next.js · Swift · Kotlin · FastAPI · PostgreSQL · GCP
+<img src="./tech/react.svg" width="28" height="28" align="center" alt="">&nbsp;React&nbsp;Native &nbsp; <img src="./tech/expo.svg" width="28" height="28" align="center" alt="">&nbsp;Expo &nbsp; <img src="./tech/typescript.svg" width="28" height="28" align="center" alt="">&nbsp;TypeScript &nbsp; <img src="./tech/nextjs.svg" width="28" height="28" align="center" alt="">&nbsp;Next.js &nbsp; <img src="./tech/swift.svg" width="28" height="28" align="center" alt="">&nbsp;Swift &nbsp; <img src="./tech/kotlin.svg" width="28" height="28" align="center" alt="">&nbsp;Kotlin &nbsp; <img src="./tech/rust.svg" width="28" height="28" align="center" alt="">&nbsp;Rust&nbsp;(C&nbsp;ABI&nbsp;·&nbsp;JNI)
 
 회사 코드와 ESSE SION 저장소는 비공개입니다. 구현 과정은 블로그에 정리했습니다.
