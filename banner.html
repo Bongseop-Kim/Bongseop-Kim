@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><!-- banner.png 원본. 1280×400을 2배율로 찍으면 banner.png, 주소 끝에 #og를 붙여 1200×630으로 찍으면 블로그 public/og.png. 블로그 저장소가 옆 폴더에 있어야 한다. 넥타이는 블로그 TieHero와 같은 합성 -->
+<style>
+@font-face{font-family:P;font-weight:800;src:url(../Kim-Bong-seop/public/fonts/Pretendard-ExtraBold.woff2)}
+@font-face{font-family:P;font-weight:500;src:url(../Kim-Bong-seop/public/fonts/Pretendard-Medium.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#eff0f3;color:#1d2230;font-family:P;overflow:hidden;width:100vw;height:100vh;position:relative}
+.t{position:absolute;left:64px;top:50%;transform:translateY(-50%);z-index:1}
+h1{font-size:104px;line-height:1;margin:0 0 24px;font-weight:800;letter-spacing:-.04em}p{margin:0;font-size:36px;font-weight:500;letter-spacing:-.02em;color:#1f47e0}
+.r{position:absolute;right:0;top:0;display:flex}
+.k{--w:264px;--u:67px;position:relative;width:var(--w);aspect-ratio:864/1536}
+.k *{position:absolute;inset:0}
+.k i{mask:url(../Kim-Bong-seop/public/about/tie/mask.png) center/100% 100%}
+.k b{mask:url(../Kim-Bong-seop/public/about/tie/knot-mask.png) center/100% 100%}
+.k u{background:var(--t) center top/calc(var(--u)*var(--s,1)) auto}.k b u{transform:scaleX(-1)}
+.k s{background:url(../Kim-Bong-seop/public/about/tie/shadow.webp) center/100% 100%}
+.og .t{left:72px}.og .k{--w:356px;--u:90px}.og .k:nth-child(3){display:none}.og p{font-size:34px}
+</style><body><div class="t"><h1>김봉섭</h1><p>모바일·프론트엔드 개발자</p></div><div class="r"></div>
+<script>if(location.hash=="#og")document.body.className="og"
+document.querySelector(".r").innerHTML=[["rings",2],["wave",1],["blossom",1]].map(([n,s])=>`<div class="k" style="--t:url(../Kim-Bong-seop/public/about/tie/${n}.svg);--s:${s}"><i><u></u></i><b><u></u></b><s></s></div>`).join("")</script>
